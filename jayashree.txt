@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Showcase for Development</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            max-width: 540px;
+            margin: auto;
+            box-shadow: 0 2px 14px rgba(0,0,0,0.10);
+        }
+        h1 {
+            color: #34495e;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .portfolio-image {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .portfolio-image img {
+            border-radius: 8px;
+            width: 220px;
+            height: 110px;
+            object-fit: cover;
+            border: 2px solid #ddd;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+        }
+        .detail-label {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .details {
+            margin: 12px 0;
+        }
+        .college {
+            margin-top: 22px;
+            font-size: 1.1em;
+            font-style: italic;
+            color: #5a5a5a;
+            text-align: center;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #e1e1e1;
+            margin: 22px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>PORTFOLIO SHOWCASE FOR DEVELOPMENT</h1>
+        <div class="portfolio-image">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=80" alt="Portfolio Showcase">
+        </div>
+        <div class="details"><span class="detail-label">STUDENT NAME:</span> V.JAYASHREE</div>
+        <div class="details"><span class="detail-label">REGISTER NO:</span> 2426J1602</div>
+        <div class="details"><span class="detail-label">NMID:</span> 419B22517477DB6A8474692E318F2E6E</div>
+        <div class="details"><span class="detail-label">DEPARTMENT:</span> B.SC(IT)</div>
+        <hr>
+        <div class="college">COLLEGE: DR.R.V ARTS AND SCIENCE COLLEGE</div>
+    </div>
+</body>
+</html>
